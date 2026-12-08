@@ -1,0 +1,4 @@
+reported_global_row,query_base,query,reference_mark,explicit_paraphrase_mark,review_status
+374937,Make a scatterplot of number_of_input_cells_or_nuclei and last_modified_timestamp?,Could you make a bar chart with the number of cells and the timings for the last update?,point,bar,needs_review
+504999,Make a CDF plot of published_timestamp with a line for each data_collection_mode.,"Create a bar chart that shows the timeline of when things were published, with lines indicating how each piece of data was gathered.",line,bar,needs_review
+378056,Make a scatterplot of last_modified_timestamp and sequencing_read_percent_q30?,Could we draft a line chart between updates and sequencing percentage quality?,point,line,needs_review
